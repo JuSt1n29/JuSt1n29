@@ -5,6 +5,8 @@
 🌐 **Network Architect:** Skilled in secure network design, VPNs (WireGuard), and server admin.<br>
 🚩 **CTF Player:** Constantly hunting for 0-days and solving complex security challenges.
 
+<img width="1648" height="1648" alt="deadface-ctf-2026-competitor" src="https://github.com/user-attachments/assets/b01b2849-30d0-4306-9932-df8dcbdd6696" />
+
 ## 🌐 Socials:
 [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Ju$t1n) 
 
